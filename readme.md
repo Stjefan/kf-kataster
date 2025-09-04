@@ -1,1 +1,1 @@
-Das Programm findet sich hier: [here](https://github.com/Stjefan/kf-kataster/releases) 
+Das Programm findet sich [hier](https://github.com/Stjefan/kf-kataster/releases) 
